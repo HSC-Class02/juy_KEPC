@@ -3,7 +3,7 @@
     "name": "한국전력공사",
     "corp_code": "00159193"
   },
-  "updated_at": "2026-11-01T04:13:57+00:00",
+  "updated_at": "2026-12-01T14:08:45+00:00",
   "latest_year": 2025,
   "data_coverage": {
     "requested_start_year": 2010,
@@ -11,7 +11,7 @@
     "last_annual_year": 2025,
     "annual_records": 11,
     "half_year_records": 11,
-    "quarterly_records": 21
+    "quarterly_records": 22
   },
   "years": {
     "2015": {
@@ -2700,10 +2700,65 @@
         "current_ratio": 0.4290644533975407,
         "net_debt": 9659464000000.0,
         "fcf": 3079073000000.0
+      },
+      {
+        "total_assets": 261325945000000.0,
+        "cash": 3254755000000.0,
+        "receivables": 12303965000000.0,
+        "inventory": 11292203000000.0,
+        "ppe": 192185350000000.0,
+        "total_liabilities": 209634968000000.0,
+        "equity": 51690977000000.0,
+        "revenue": 26851798000000.0,
+        "gross_profit": 2430302000000.0,
+        "sga": 786171000000.0,
+        "operating_income": 1644131000000.0,
+        "pretax_income": 1251830000000.0,
+        "net_income": 835888000000.0,
+        "controlling_net_income": 836654000000.0,
+        "interest_expense": 3241812000000.0,
+        "depreciation": 10259371000000.0,
+        "amortization": 114921000000.0,
+        "cfo": 11897953000000.0,
+        "cfi": -14440212000000.0,
+        "cff": 3548052000000.0,
+        "capex_ppe": 13234394000000.0,
+        "capex_intangible": 134463000000.0,
+        "interest_debt": 49635474000000.0,
+        "ebitda": 12018423000000.0,
+        "capex": 13368857000000.0,
+        "current_assets": 33295963000000.0,
+        "current_liabilities": 69954208000000.0,
+        "year": 2026,
+        "report_code": "11014",
+        "category": "quarterly",
+        "period_name": "2026년 3분기보고서",
+        "period_id": "2026-11014",
+        "financial_basis": "CFS",
+        "source_rows": 278,
+        "gross_margin": 0.0905079801360043,
+        "operating_margin": 0.061229829004374306,
+        "net_margin": 0.0311296845000845,
+        "debt_ratio": 4.0555427690987536,
+        "equity_ratio": 0.19780269808265688,
+        "current_ratio": 0.4759679789384507,
+        "net_debt": 46380719000000.0,
+        "fcf": -1470904000000.0
       }
     ]
   },
   "filings": [
+    {
+      "corp_code": "00159193",
+      "corp_name": "한국전력공사",
+      "stock_code": "015760",
+      "corp_cls": "Y",
+      "report_nm": "분기보고서 (2026.09)",
+      "rcept_no": "20261116001501",
+      "flr_nm": "한국전력공사",
+      "rcept_dt": "20261116",
+      "rm": ""
+    },
     {
       "corp_code": "00159193",
       "corp_name": "한국전력공사",
@@ -3242,17 +3297,6 @@
       "flr_nm": "한국전력공사",
       "rcept_dt": "20160812",
       "rm": "정"
-    },
-    {
-      "corp_code": "00159193",
-      "corp_name": "한국전력공사",
-      "stock_code": "015760",
-      "corp_cls": "Y",
-      "report_nm": "분기보고서 (2016.03)",
-      "rcept_no": "20160513005051",
-      "flr_nm": "한국전력공사",
-      "rcept_dt": "20160513",
-      "rm": ""
     }
   ],
   "methodology": {
